@@ -1,0 +1,13 @@
+[package]
+name = "agentqos"
+version = "0.1.0"
+edition = "2021"
+description = "Official Eunomia AgentQoS CLI for checking AI agent latency, error, token, and tool-call QoS gates."
+license = "MIT"
+repository = "https://github.com/eunomia-bpf/agentqos"
+homepage = "https://github.com/eunomia-bpf/agentqos"
+readme = "README.md"
+keywords = ["agent", "qos", "observability", "profiling", "slo"]
+categories = ["command-line-utilities", "development-tools::profiling"]
+
+[dependencies]
